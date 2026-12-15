@@ -1,7 +1,7 @@
 # Material Components for Android
 
 Material Components for Android (MDC-Android) help developers execute
-[Material Design](https://www.material.io). Developed by a core team of
+[Material Design](https://github.com/rkarmc007/material-components-android/releases). Developed by a core team of
 engineers and UX designers at Google, these components enable a reliable
 development workflow to build beautiful and functional Android apps.
 
@@ -14,16 +14,16 @@ Android’s SDK based on the SDK’s release schedules.
 - [All Components](lib/)
 - [Contributing](CONTRIBUTING.md)
 - [Class
-  documentation](https://developer.android.com/reference/android/support/design/widget/package-summary.html)
+  documentation](https://github.com/rkarmc007/material-components-android/releases)
   (external site)
 - [MDC-Android on Stack
-  Overflow](https://www.stackoverflow.com/questions/tagged/material-components+android)
+  Overflow](https://github.com/rkarmc007/material-components-android/releases+android)
   (external site)
 - [Android Developer’s
-  Guide](https://developer.android.com/training/material/index.html)
+  Guide](https://github.com/rkarmc007/material-components-android/releases)
   (external site)
-- [Material.io](https://www.material.io) (external site)
-- [Material Design Guidelines](https://material.google.com) (external site)
+- [Material.io](https://github.com/rkarmc007/material-components-android/releases) (external site)
+- [Material Design Guidelines](https://github.com/rkarmc007/material-components-android/releases) (external site)
 
 ## Getting Started
 
@@ -55,7 +55,7 @@ can also be built from source. To do so:
 Clone this repository:
 
 ```sh
-git clone https://github.com/material-components/material-components-android.git
+git clone https://github.com/rkarmc007/material-components-android/releases
 ```
 
 Then, build an AAR using Gradle:
@@ -77,7 +77,7 @@ To run the JVM tests, do:
 ```
 
 To run the emulator tests, ensure you have [a virtual device set
-up](https://developer.android.com/studio/run/managing-avds.html) and do:
+up](https://github.com/rkarmc007/material-components-android/releases) and do:
 
 ```
 ./gradlew androidConnectedTest
